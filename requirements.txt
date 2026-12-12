@@ -1,5 +1,9 @@
-Django==5.2.18
+Django==5.2.20
 djangorestframework==3.18.3
-django-rosetta==0.10.3
+django-rosetta==0.10.4
+polib==1.2.0
 psutil==7.2.2
 requests==2.34.2
+urllib3==2.8.0
+idna==3.22
+certifi==2026.11.20
