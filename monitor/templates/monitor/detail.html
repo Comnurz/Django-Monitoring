@@ -49,7 +49,7 @@
 			    <p>{% trans 'Are you sure delete' %} {{server.server_name}} </p>
 			   </div>
 			   <div class="modal-footer">
-			    <button type="button" class="btn btn-danger" data-dismiss="modal" onclick="location.href='{% url 'deleteServer' pk=server.id %}'">{% trans 'I am Sure' %}</button>
+			    <form method="post" action="{% url 'deleteServer' pk=server.id %}" style="display:inline">{% csrf_token %}<button type="submit" class="btn btn-danger">{% trans 'I am Sure' %}</button></form>
 			    <button type="button" class="btn btn-default" data-dismiss="modal">{% trans 'Close' %}</button>
 			   </div>
 			  </div>

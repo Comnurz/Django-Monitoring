@@ -1,6 +1,8 @@
 import secrets
 
+from django.contrib.auth.decorators import login_required
 from django.http import HttpResponse
+from django.views.decorators.http import require_POST
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
@@ -210,6 +212,8 @@ def detail(request):
                   {'form': form, 'servers': servers})
 
 
+@login_required
+@require_POST
 def delete_server(request, pk: str):
     current_user = request.user
 
