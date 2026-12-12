@@ -21,6 +21,8 @@ urlpatterns = [
     re_path(r'^cpuchart/(?P<pk>[0-9]+)/$', views.cpu_chart, name='cpu_chart'),
     re_path(r'^diskchart/(?P<pk>[0-9]+)/$', views.disk_chart, name='disk_chart'),
     re_path(r'^chart/(?P<pk>[0-9]+)/$', views.chart, name='chart'),
+    re_path(r'^delete/(?P<pk>[0-9]+)/$', views.delete_server,
+            name='deleteServer'),
 
     # Example pages
     re_path(r'^exampleramchart/', views.example_ram_chart,
